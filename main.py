@@ -27,6 +27,8 @@ The line chosen:
 The program is deterministic: it writes that one line, and only that
 line, to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt when set).
 Standard library only, no network, no input, no randomness.
+
+Fix pass (9 Dec 2026): comment-only revision -- no output change.
 """
 
 import os
